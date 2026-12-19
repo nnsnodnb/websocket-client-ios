@@ -1,5 +1,5 @@
 {
-  "originHash" : "a2cd2397bf37ce84daeab37bdb1eaf63823dcf9a94ecd26c8b1bbe3915cc0579",
+  "originHash" : "391fe5e7d6ca040d595071d7b8d4ed8980cfb18a736b7588200bd0b086b18ab6",
   "pins" : [
     {
       "identity" : "abseil-cpp-binary",
@@ -159,8 +159,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/pointfreeco/swift-case-paths",
       "state" : {
-        "revision" : "cb4cba6a8a46a86db0d37dbe09935ead6b24c91a",
-        "version" : "1.10.0"
+        "revision" : "62b28ae0c444549f8a9ea398fbe3d809937737e8",
+        "version" : "1.11.1"
       }
     },
     {
@@ -186,8 +186,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/pointfreeco/swift-composable-architecture.git",
       "state" : {
-        "revision" : "377da4061db10d26337a71bb279c506bb951f50f",
-        "version" : "1.26.2"
+        "revision" : "be32229361c456bf5a4edf51b2a9f2eefaf8e998",
+        "version" : "1.27.0"
       }
     },
     {
