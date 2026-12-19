@@ -181,6 +181,23 @@ extension FormReducer.Destination.State: Equatable {}
 // MARK: - FormReducer.Destination.State Sendable
 extension FormReducer.Destination.State: Sendable {}
 
+// MARK: - FormReducer.Destination.CaseScope
+public extension FormReducer.Destination.CaseScope {
+  // swiftlint:disable:next identifier_name
+  static var _allCaseKeyPaths: [PartialCaseKeyPath<FormReducer.Destination.CaseScope>] {
+    [\.connection, \.alert]
+  }
+
+  var `case`: PartialCaseKeyPath<FormReducer.Destination.CaseScope> {
+    switch self {
+    case .connection:
+      \.connection
+    case .alert:
+      \.alert
+    }
+  }
+}
+
 struct FormPage: View {
   @Bindable var store: StoreOf<FormReducer>
 
