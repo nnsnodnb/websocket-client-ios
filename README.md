@@ -10,8 +10,8 @@ WebSocket Client for iOS
 
 ```command
 $ xcodebuild -version
-Xcode 27.2
-Build version 27B52
+Xcode 27.3
+Build version 27C47
 ```
 
 ### Ruby
