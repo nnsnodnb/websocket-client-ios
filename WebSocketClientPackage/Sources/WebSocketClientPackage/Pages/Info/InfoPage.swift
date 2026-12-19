@@ -218,6 +218,21 @@ public struct InfoReducer: Sendable {
 // MARK: - InfoReducer.Path.State Equatable
 extension InfoReducer.Path.State: Equatable {}
 
+// MARK: - InfoReducer.Path.CaseScope
+public extension InfoReducer.Path.CaseScope {
+  // swiftlint:disable:next identifier_name
+  static var _allCaseKeyPaths: [PartialCaseKeyPath<InfoReducer.Path.CaseScope>] {
+    [\.licenseDetail]
+  }
+
+  var `case`: PartialCaseKeyPath<InfoReducer.Path.CaseScope> {
+    switch self {
+    case .licenseDetail:
+      \.licenseDetail
+    }
+  }
+}
+
 struct InfoPage: View {
   @Bindable var store: StoreOf<InfoReducer>
 
